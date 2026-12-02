@@ -3,25 +3,25 @@
     "id": "25576",
     "name": "26UP Top Price 50 선수팩 (10~11강, 121+)",
     "image": null,
-    "expectedBp": 3572769230.769231,
+    "expectedBp": 3668461538.4615383,
     "expectedValue": {
-        "bp_player": 3572769230.769231
+        "bp_player": 3668461538.4615383
     },
     "percentile": {
-        "0": 45800000000,
+        "0": 43000000000,
         "1": 16300000000,
-        "2": 13300000000,
-        "5": 9440000000,
+        "2": 13500000000,
+        "5": 9650000000,
         "10": 8000000000,
-        "20": 4330000000,
-        "30": 2830000000,
-        "40": 2670000000,
-        "50": 2380000000,
-        "60": 2180000000,
-        "70": 1750000000,
-        "80": 1610000000,
-        "90": 1380000000,
-        "100": 1090000000
+        "20": 4350000000,
+        "30": 2980000000,
+        "40": 2900000000,
+        "50": 2500000000,
+        "60": 2290000000,
+        "70": 1840000000,
+        "80": 1700000000,
+        "90": 1400000000,
+        "100": 1150000000
     },
     "playerList": [
         {
@@ -36,7 +36,7 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 45800000000,
+            "value": 43000000000,
             "probability": 0.00307692307692308
         },
         {
@@ -51,7 +51,7 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 25000000000,
+            "value": 20500000000,
             "probability": 0.00307692307692308
         },
         {
@@ -96,8 +96,23 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 15300000000,
+            "value": 15400000000,
             "probability": 0.00307692307692308
+        },
+        {
+            "player": {
+                "id": 254243,
+                "name": "엘리엇 앤더슨",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 145,
+                "position": "CDM",
+                "nation": 42,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 13500000000,
+            "probability": 0.0061538461538461495
         },
         {
             "player": {
@@ -111,7 +126,7 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 13300000000,
+            "value": 13500000000,
             "probability": 0.0061538461538461495
         },
         {
@@ -126,37 +141,7 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 12700000000,
-            "probability": 0.0061538461538461495
-        },
-        {
-            "player": {
-                "id": 241159,
-                "name": "마크 게히",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 145,
-                "position": "CB",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 12600000000,
-            "probability": 0.0061538461538461495
-        },
-        {
-            "player": {
-                "id": 254243,
-                "name": "엘리엇 앤더슨",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 145,
-                "position": "CDM",
-                "nation": 42,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 12200000000,
+            "value": 13200000000,
             "probability": 0.0061538461538461495
         },
         {
@@ -171,23 +156,23 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 11400000000,
+            "value": 12000000000,
             "probability": 0.0061538461538461495
         },
         {
             "player": {
-                "id": 78012,
-                "name": "얀 디오만데",
+                "id": 241159,
+                "name": "마크 게히",
                 "season": "26UP",
                 "season_no": 878,
-                "ovr": 144,
-                "position": "RW",
-                "nation": null,
-                "upgrade": 10,
-                "pay": 33
+                "ovr": 145,
+                "position": "CB",
+                "nation": 14,
+                "upgrade": 11,
+                "pay": 31
             },
-            "value": 9440000000,
-            "probability": 0.012307692307692299
+            "value": 11500000000,
+            "probability": 0.0061538461538461495
         },
         {
             "player": {
@@ -201,22 +186,22 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 9040000000,
+            "value": 9650000000,
             "probability": 0.012307692307692299
         },
         {
             "player": {
-                "id": 256261,
-                "name": "M. 티아우",
+                "id": 78012,
+                "name": "얀 디오만데",
                 "season": "26UP",
                 "season_no": 878,
-                "ovr": 142,
-                "position": "CB",
-                "nation": 21,
-                "upgrade": 11,
-                "pay": 30
+                "ovr": 144,
+                "position": "RW",
+                "nation": null,
+                "upgrade": 10,
+                "pay": 33
             },
-            "value": 8500000000,
+            "value": 9600000000,
             "probability": 0.012307692307692299
         },
         {
@@ -230,6 +215,21 @@
                 "nation": 14,
                 "upgrade": 11,
                 "pay": 31
+            },
+            "value": 8400000000,
+            "probability": 0.012307692307692299
+        },
+        {
+            "player": {
+                "id": 256261,
+                "name": "M. 티아우",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 142,
+                "position": "CB",
+                "nation": 21,
+                "upgrade": 11,
+                "pay": 30
             },
             "value": 8330000000,
             "probability": 0.012307692307692299
@@ -261,7 +261,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 7380000000,
+            "value": 7830000000,
             "probability": 0.021538461538461503
         },
         {
@@ -276,7 +276,7 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 5840000000,
+            "value": 5980000000,
             "probability": 0.021538461538461503
         },
         {
@@ -291,7 +291,7 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 5280000000,
+            "value": 5700000000,
             "probability": 0.021538461538461503
         },
         {
@@ -306,7 +306,22 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 4930000000,
+            "value": 4560000000,
+            "probability": 0.021538461538461503
+        },
+        {
+            "player": {
+                "id": 229476,
+                "name": "발데마르 안톤",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 145,
+                "position": "CB",
+                "nation": 21,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 4350000000,
             "probability": 0.021538461538461503
         },
         {
@@ -321,8 +336,8 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 4330000000,
-            "probability": 0.021538461538461503
+            "value": 4130000000,
+            "probability": 0.0276923076923077
         },
         {
             "player": {
@@ -336,67 +351,7 @@
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 3730000000,
-            "probability": 0.0276923076923077
-        },
-        {
-            "player": {
-                "id": 229476,
-                "name": "발데마르 안톤",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 145,
-                "position": "CB",
-                "nation": 21,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 3350000000,
-            "probability": 0.0276923076923077
-        },
-        {
-            "player": {
-                "id": 261299,
-                "name": "A. 스콧",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 142,
-                "position": "CM",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 30
-            },
-            "value": 3010000000,
-            "probability": 0.0276923076923077
-        },
-        {
-            "player": {
-                "id": 238794,
-                "name": "비니시우스",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 144,
-                "position": "LW",
-                "nation": 54,
-                "upgrade": 10,
-                "pay": 33
-            },
-            "value": 2830000000,
-            "probability": 0.0276923076923077
-        },
-        {
-            "player": {
-                "id": 226166,
-                "name": "노르디 무키엘레",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 143,
-                "position": "CB",
-                "nation": 18,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 2750000000,
+            "value": 3820000000,
             "probability": 0.0276923076923077
         },
         {
@@ -411,8 +366,23 @@
                 "upgrade": 10,
                 "pay": 30
             },
-            "value": 2700000000,
-            "probability": 0.0338461538461539
+            "value": 3160000000,
+            "probability": 0.0276923076923077
+        },
+        {
+            "player": {
+                "id": 238794,
+                "name": "비니시우스",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 144,
+                "position": "LW",
+                "nation": 54,
+                "upgrade": 10,
+                "pay": 33
+            },
+            "value": 2980000000,
+            "probability": 0.0276923076923077
         },
         {
             "player": {
@@ -426,7 +396,22 @@
                 "upgrade": 10,
                 "pay": 31
             },
-            "value": 2670000000,
+            "value": 2970000000,
+            "probability": 0.0276923076923077
+        },
+        {
+            "player": {
+                "id": 226166,
+                "name": "노르디 무키엘레",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 143,
+                "position": "CB",
+                "nation": 18,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 2920000000,
             "probability": 0.0338461538461539
         },
         {
@@ -441,7 +426,7 @@
                 "upgrade": 10,
                 "pay": 32
             },
-            "value": 2660000000,
+            "value": 2900000000,
             "probability": 0.0338461538461539
         },
         {
@@ -456,22 +441,22 @@
                 "upgrade": 10,
                 "pay": 31
             },
-            "value": 2620000000,
+            "value": 2680000000,
             "probability": 0.0338461538461539
         },
         {
             "player": {
-                "id": 218667,
-                "name": "베르나르두 실바",
+                "id": 261299,
+                "name": "A. 스콧",
                 "season": "26UP",
                 "season_no": 878,
-                "ovr": 144,
-                "position": "CAM",
-                "nation": 38,
+                "ovr": 142,
+                "position": "CM",
+                "nation": 14,
                 "upgrade": 11,
-                "pay": 32
+                "pay": 30
             },
-            "value": 2380000000,
+            "value": 2560000000,
             "probability": 0.0338461538461539
         },
         {
@@ -486,37 +471,22 @@
                 "upgrade": 10,
                 "pay": 31
             },
-            "value": 2270000000,
+            "value": 2500000000,
             "probability": 0.0338461538461539
         },
         {
             "player": {
-                "id": 260247,
-                "name": "모건 로저스",
+                "id": 218667,
+                "name": "베르나르두 실바",
                 "season": "26UP",
                 "season_no": 878,
-                "ovr": 142,
+                "ovr": 144,
                 "position": "CAM",
-                "nation": 14,
-                "upgrade": 10,
+                "nation": 38,
+                "upgrade": 11,
                 "pay": 32
             },
-            "value": 2200000000,
-            "probability": 0.0338461538461539
-        },
-        {
-            "player": {
-                "id": 254088,
-                "name": "아마드",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 142,
-                "position": "RW",
-                "nation": 108,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 2180000000,
+            "value": 2420000000,
             "probability": 0.0338461538461539
         },
         {
@@ -531,7 +501,22 @@
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 2070000000,
+            "value": 2330000000,
+            "probability": 0.0338461538461539
+        },
+        {
+            "player": {
+                "id": 254088,
+                "name": "아마드",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 142,
+                "position": "RW",
+                "nation": 108,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 2290000000,
             "probability": 0.0338461538461539
         },
         {
@@ -546,22 +531,37 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 2020000000,
+            "value": 2080000000,
             "probability": 0.0338461538461539
         },
         {
             "player": {
-                "id": 258908,
-                "name": "얀 폴 반헤커",
+                "id": 260247,
+                "name": "모건 로저스",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 142,
+                "position": "CAM",
+                "nation": 14,
+                "upgrade": 10,
+                "pay": 32
+            },
+            "value": 2070000000,
+            "probability": 0.0338461538461539
+        },
+        {
+            "player": {
+                "id": 243657,
+                "name": "제임스 가너",
                 "season": "26UP",
                 "season_no": 878,
                 "ovr": 144,
-                "position": "CB",
-                "nation": 34,
+                "position": "CDM",
+                "nation": 14,
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 1750000000,
+            "value": 1840000000,
             "probability": 0.0276923076923077
         },
         {
@@ -576,22 +576,22 @@
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 1730000000,
+            "value": 1800000000,
             "probability": 0.0276923076923077
         },
         {
             "player": {
-                "id": 243657,
-                "name": "제임스 가너",
+                "id": 258908,
+                "name": "얀 폴 반헤커",
                 "season": "26UP",
                 "season_no": 878,
                 "ovr": 144,
-                "position": "CDM",
-                "nation": 14,
+                "position": "CB",
+                "nation": 34,
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 1630000000,
+            "value": 1760000000,
             "probability": 0.0276923076923077
         },
         {
@@ -606,22 +606,7 @@
                 "upgrade": 10,
                 "pay": 32
             },
-            "value": 1610000000,
-            "probability": 0.0276923076923077
-        },
-        {
-            "player": {
-                "id": 226110,
-                "name": "니콜라 페페",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 144,
-                "position": "RW",
-                "nation": 108,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 1510000000,
+            "value": 1700000000,
             "probability": 0.0276923076923077
         },
         {
@@ -636,23 +621,8 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 1500000000,
-            "probability": 0.021538461538461503
-        },
-        {
-            "player": {
-                "id": 234826,
-                "name": "토니 마르티네스",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 144,
-                "position": "ST",
-                "nation": 45,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 1430000000,
-            "probability": 0.021538461538461503
+            "value": 1600000000,
+            "probability": 0.0276923076923077
         },
         {
             "player": {
@@ -666,22 +636,37 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 1420000000,
+            "value": 1470000000,
             "probability": 0.021538461538461503
         },
         {
             "player": {
-                "id": 244067,
-                "name": "막상스 라크루아",
+                "id": 247263,
+                "name": "에드몽 탑소바",
                 "season": "26UP",
                 "season_no": 878,
-                "ovr": 142,
+                "ovr": 143,
                 "position": "CB",
-                "nation": 18,
-                "upgrade": 10,
-                "pay": 31
+                "nation": 101,
+                "upgrade": 11,
+                "pay": 30
             },
-            "value": 1380000000,
+            "value": 1450000000,
+            "probability": 0.021538461538461503
+        },
+        {
+            "player": {
+                "id": 226110,
+                "name": "니콜라 페페",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 144,
+                "position": "RW",
+                "nation": 108,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 1440000000,
             "probability": 0.021538461538461503
         },
         {
@@ -696,8 +681,38 @@
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 1330000000,
+            "value": 1400000000,
             "probability": 0.021538461538461503
+        },
+        {
+            "player": {
+                "id": 234826,
+                "name": "토니 마르티네스",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 144,
+                "position": "ST",
+                "nation": 45,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 1380000000,
+            "probability": 0.021538461538461503
+        },
+        {
+            "player": {
+                "id": 244067,
+                "name": "막상스 라크루아",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 142,
+                "position": "CB",
+                "nation": 18,
+                "upgrade": 10,
+                "pay": 31
+            },
+            "value": 1290000000,
+            "probability": 0.012307692307692299
         },
         {
             "player": {
@@ -711,52 +726,7 @@
                 "upgrade": 10,
                 "pay": 31
             },
-            "value": 1310000000,
-            "probability": 0.012307692307692299
-        },
-        {
-            "player": {
-                "id": 247263,
-                "name": "에드몽 탑소바",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 143,
-                "position": "CB",
-                "nation": 101,
-                "upgrade": 11,
-                "pay": 30
-            },
-            "value": 1290000000,
-            "probability": 0.012307692307692299
-        },
-        {
-            "player": {
-                "id": 71418,
-                "name": "B. 투레",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 143,
-                "position": "LW",
-                "nation": 108,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 1190000000,
-            "probability": 0.012307692307692299
-        },
-        {
-            "player": {
-                "id": 270857,
-                "name": "마테우스 페르난데스",
-                "season": "26UP",
-                "season_no": 878,
-                "ovr": 143,
-                "position": "CM",
-                "nation": 38,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 1120000000,
+            "value": 1230000000,
             "probability": 0.012307692307692299
         },
         {
@@ -771,7 +741,37 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 1090000000,
+            "value": 1160000000,
+            "probability": 0.012307692307692299
+        },
+        {
+            "player": {
+                "id": 270857,
+                "name": "마테우스 페르난데스",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 143,
+                "position": "CM",
+                "nation": 38,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 1150000000,
+            "probability": 0.012307692307692299
+        },
+        {
+            "player": {
+                "id": 254551,
+                "name": "G. 미코타제",
+                "season": "26UP",
+                "season_no": 878,
+                "ovr": 142,
+                "position": "ST",
+                "nation": null,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 1150000000,
             "probability": 0.012307692307692299
         }
     ]

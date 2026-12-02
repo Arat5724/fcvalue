@@ -3,25 +3,25 @@
     "id": "25741",
     "name": "[열쇠 450개] DR, 26KB Top Price 25 (11강, 120+)",
     "image": null,
-    "expectedBp": 2761417084.6271214,
+    "expectedBp": 3528112092.36979,
     "expectedValue": {
-        "bp_player": 2761417084.6271214
+        "bp_player": 3528112092.36979
     },
     "percentile": {
-        "0": 76900000000,
-        "1": 4010000000,
-        "2": 4010000000,
-        "5": 3670000000,
-        "10": 3670000000,
-        "20": 2880000000,
-        "30": 2830000000,
-        "40": 2800000000,
-        "50": 2760000000,
-        "60": 2740000000,
-        "70": 2560000000,
-        "80": 2330000000,
-        "90": 2290000000,
-        "100": 2030000000
+        "0": 93100000000,
+        "1": 4540000000,
+        "2": 4540000000,
+        "5": 4450000000,
+        "10": 4450000000,
+        "20": 4010000000,
+        "30": 3750000000,
+        "40": 3580000000,
+        "50": 3150000000,
+        "60": 3100000000,
+        "70": 3100000000,
+        "80": 3090000000,
+        "90": 3030000000,
+        "100": 2760000000
     },
     "playerList": [
         {
@@ -36,7 +36,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 76900000000,
+            "value": 93100000000,
             "probability": 2.1114445786e-08
         },
         {
@@ -51,7 +51,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 33300000000,
+            "value": 32300000000,
             "probability": 4.2228891572e-08
         },
         {
@@ -66,7 +66,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 29300000000,
+            "value": 27000000000,
             "probability": 6.3343337358e-08
         },
         {
@@ -81,7 +81,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 18100000000,
+            "value": 25000000000,
             "probability": 8.4457783144e-08
         },
         {
@@ -116,6 +116,21 @@
         },
         {
             "player": {
+                "id": 49072,
+                "name": "디에고 포를란",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 142,
+                "position": "ST",
+                "nation": 60,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 7610000000,
+            "probability": 1.26686674715e-07
+        },
+        {
+            "player": {
                 "id": 10535,
                 "name": "차비",
                 "season": "DR",
@@ -126,7 +141,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 7160000000,
+            "value": 7260000000,
             "probability": 1.26686674715e-07
         },
         {
@@ -141,7 +156,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 5340000000,
+            "value": 6400000000,
             "probability": 1.26686674715e-07
         },
         {
@@ -156,8 +171,8 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 5210000000,
-            "probability": 1.26686674715e-07
+            "value": 5730000000,
+            "probability": 1.9003001207324e-05
         },
         {
             "player": {
@@ -171,8 +186,38 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 4130000000,
-            "probability": 1.9003001207324e-05
+            "value": 4540000000,
+            "probability": 0.040117446993239596
+        },
+        {
+            "player": {
+                "id": 214101,
+                "name": "파울루 푸트리",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 143,
+                "position": "CAM",
+                "nation": 38,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 4450000000,
+            "probability": 0.0675662265149298
+        },
+        {
+            "player": {
+                "id": 233018,
+                "name": "김대원",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 143,
+                "position": "LW",
+                "nation": 167,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 4430000000,
+            "probability": 0.0717891156721129
         },
         {
             "player": {
@@ -187,22 +232,37 @@
                 "pay": 33
             },
             "value": 4010000000,
-            "probability": 0.040117446993239596
+            "probability": 0.0950150060366201
         },
         {
             "player": {
-                "id": 49072,
-                "name": "디에고 포를란",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 142,
-                "position": "ST",
-                "nation": 60,
+                "id": 83203,
+                "name": "네게바",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 141,
+                "position": "LW",
+                "nation": null,
                 "upgrade": 11,
-                "pay": 31
+                "pay": 30
             },
-            "value": 3670000000,
-            "probability": 0.0675662265149298
+            "value": 3750000000,
+            "probability": 0.09923789519380319
+        },
+        {
+            "player": {
+                "id": 232000,
+                "name": "이승우",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 141,
+                "position": "LW",
+                "nation": 167,
+                "upgrade": 11,
+                "pay": 30
+            },
+            "value": 3580000000,
+            "probability": 0.101349339772395
         },
         {
             "player": {
@@ -216,8 +276,23 @@
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 2980000000,
-            "probability": 0.0717891156721129
+            "value": 3150000000,
+            "probability": 0.0969153061573525
+        },
+        {
+            "player": {
+                "id": 234264,
+                "name": "정승원",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 143,
+                "position": "RW",
+                "nation": 167,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 3100000000,
+            "probability": 0.0861469388065355
         },
         {
             "player": {
@@ -231,38 +306,83 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 2880000000,
-            "probability": 0.0950150060366201
+            "value": 3100000000,
+            "probability": 0.0812906162757749
         },
         {
             "player": {
-                "id": 263029,
-                "name": "로스",
+                "id": 259325,
+                "name": "갈레고",
                 "season": "26KB",
                 "season_no": 883,
                 "ovr": 142,
+                "position": "LW",
+                "nation": 54,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 3090000000,
+            "probability": 0.0696776710935214
+        },
+        {
+            "player": {
+                "id": 261128,
+                "name": "이기혁",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 142,
+                "position": "CB",
+                "nation": 167,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 3090000000,
+            "probability": 0.05912044820056359
+        },
+        {
+            "player": {
+                "id": 267401,
+                "name": "조위제",
+                "season": "26KB",
+                "season_no": 883,
+                "ovr": 141,
                 "position": "CB",
                 "nation": null,
                 "upgrade": 11,
                 "pay": 30
             },
-            "value": 2830000000,
-            "probability": 0.09923789519380319
+            "value": 3030000000,
+            "probability": 0.0498300920547607
         },
         {
             "player": {
-                "id": 238173,
-                "name": "모재현",
+                "id": 270203,
+                "name": "야구 카리엘루",
                 "season": "26KB",
                 "season_no": 883,
-                "ovr": 141,
-                "position": "RW",
-                "nation": 167,
+                "ovr": 142,
+                "position": "ST",
+                "nation": 54,
                 "upgrade": 11,
-                "pay": 30
+                "pay": 31
             },
-            "value": 2800000000,
-            "probability": 0.101349339772395
+            "value": 3030000000,
+            "probability": 0.0405397359089579
+        },
+        {
+            "player": {
+                "id": 30110,
+                "name": "디미타르 베르바토프",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 143,
+                "position": "ST",
+                "nation": 9,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 2790000000,
+            "probability": 0.0270264906059719
         },
         {
             "player": {
@@ -277,126 +397,6 @@
                 "pay": 33
             },
             "value": 2760000000,
-            "probability": 0.0969153061573525
-        },
-        {
-            "player": {
-                "id": 261128,
-                "name": "이기혁",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 142,
-                "position": "CB",
-                "nation": 167,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 2740000000,
-            "probability": 0.0861469388065355
-        },
-        {
-            "player": {
-                "id": 233018,
-                "name": "김대원",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 143,
-                "position": "LW",
-                "nation": 167,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 2560000000,
-            "probability": 0.0812906162757749
-        },
-        {
-            "player": {
-                "id": 234264,
-                "name": "정승원",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 143,
-                "position": "RW",
-                "nation": 167,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 2330000000,
-            "probability": 0.0696776710935214
-        },
-        {
-            "player": {
-                "id": 270203,
-                "name": "야구 카리엘루",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 142,
-                "position": "ST",
-                "nation": 54,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 2310000000,
-            "probability": 0.05912044820056359
-        },
-        {
-            "player": {
-                "id": 30110,
-                "name": "디미타르 베르바토프",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 143,
-                "position": "ST",
-                "nation": 9,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 2290000000,
-            "probability": 0.0498300920547607
-        },
-        {
-            "player": {
-                "id": 70419,
-                "name": "이탈로",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 141,
-                "position": "CM",
-                "nation": 54,
-                "upgrade": 11,
-                "pay": 30
-            },
-            "value": 2180000000,
-            "probability": 0.0405397359089579
-        },
-        {
-            "player": {
-                "id": 54050,
-                "name": "웨인 루니",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 143,
-                "position": "CF",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 2150000000,
-            "probability": 0.0270264906059719
-        },
-        {
-            "player": {
-                "id": 236757,
-                "name": "P. 클리말라",
-                "season": "26KB",
-                "season_no": 883,
-                "ovr": 142,
-                "position": "ST",
-                "nation": null,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 2030000000,
             "probability": 0.0143578231344226
         }
     ]
