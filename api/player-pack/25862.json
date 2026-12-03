@@ -3,42 +3,27 @@
     "id": "25862",
     "name": "DR Top Price 35 선수팩 (8~9강)",
     "image": null,
-    "expectedBp": 458047154.1846767,
+    "expectedBp": 457057192.70389223,
     "expectedValue": {
-        "bp_player": 458047154.1846767
+        "bp_player": 457057192.70389223
     },
     "percentile": {
-        "0": 7890000000,
+        "0": 7780000000,
         "1": 1130000000,
-        "2": 1030000000,
-        "5": 958000000,
-        "10": 839000000,
-        "20": 519000000,
-        "30": 469000000,
-        "40": 410000000,
-        "50": 409000000,
-        "60": 384000000,
-        "70": 375000000,
-        "80": 290000000,
-        "90": 270000000,
-        "100": 169000000
+        "2": 1040000000,
+        "5": 1030000000,
+        "10": 848000000,
+        "20": 536000000,
+        "30": 501000000,
+        "40": 394000000,
+        "50": 392000000,
+        "60": 357000000,
+        "70": 340000000,
+        "80": 293000000,
+        "90": 254000000,
+        "100": 173000000
     },
     "playerList": [
-        {
-            "player": {
-                "id": 37576,
-                "name": "호나우두",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 140,
-                "position": "ST",
-                "nation": 54,
-                "upgrade": 9,
-                "pay": 34
-            },
-            "value": 7890000000,
-            "probability": 1.9602654199379e-05
-        },
         {
             "player": {
                 "id": 1625,
@@ -51,7 +36,22 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 6050000000,
+            "value": 7780000000,
+            "probability": 1.9602654199379e-05
+        },
+        {
+            "player": {
+                "id": 37576,
+                "name": "호나우두",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 140,
+                "position": "ST",
+                "nation": 54,
+                "upgrade": 9,
+                "pay": 34
+            },
+            "value": 7100000000,
             "probability": 1.9602654199379e-05
         },
         {
@@ -66,22 +66,7 @@
                 "upgrade": 8,
                 "pay": 34
             },
-            "value": 4080000000,
-            "probability": 1.9602654199379e-05
-        },
-        {
-            "player": {
-                "id": 37576,
-                "name": "호나우두",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 138,
-                "position": "ST",
-                "nation": 54,
-                "upgrade": 8,
-                "pay": 34
-            },
-            "value": 2920000000,
+            "value": 4890000000,
             "probability": 1.9602654199379e-05
         },
         {
@@ -96,7 +81,22 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 2430000000,
+            "value": 2290000000,
+            "probability": 1.9602654199379e-05
+        },
+        {
+            "player": {
+                "id": 37576,
+                "name": "호나우두",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 138,
+                "position": "ST",
+                "nation": 54,
+                "upgrade": 8,
+                "pay": 34
+            },
+            "value": 2230000000,
             "probability": 1.9602654199379e-05
         },
         {
@@ -111,7 +111,7 @@
                 "upgrade": 9,
                 "pay": 33
             },
-            "value": 1940000000,
+            "value": 2170000000,
             "probability": 3.920530839875701e-05
         },
         {
@@ -126,7 +126,22 @@
                 "upgrade": 9,
                 "pay": 35
             },
-            "value": 1500000000,
+            "value": 1640000000,
+            "probability": 3.920530839875701e-05
+        },
+        {
+            "player": {
+                "id": 13128,
+                "name": "안드리 셰우첸코",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 139,
+                "position": "ST",
+                "nation": 49,
+                "upgrade": 8,
+                "pay": 34
+            },
+            "value": 1610000000,
             "probability": 3.920530839875701e-05
         },
         {
@@ -146,36 +161,6 @@
         },
         {
             "player": {
-                "id": 28130,
-                "name": "호나우지뉴",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 141,
-                "position": "LW",
-                "nation": 54,
-                "upgrade": 8,
-                "pay": 34
-            },
-            "value": 1190000000,
-            "probability": 3.920530839875701e-05
-        },
-        {
-            "player": {
-                "id": 13128,
-                "name": "안드리 셰우첸코",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 139,
-                "position": "ST",
-                "nation": 49,
-                "upgrade": 8,
-                "pay": 34
-            },
-            "value": 1130000000,
-            "probability": 0.0196026541993786
-        },
-        {
-            "player": {
                 "id": 247703,
                 "name": "이언 러시",
                 "season": "DR",
@@ -186,7 +171,22 @@
                 "upgrade": 8,
                 "pay": 33
             },
-            "value": 1030000000,
+            "value": 1130000000,
+            "probability": 0.0196026541993786
+        },
+        {
+            "player": {
+                "id": 28130,
+                "name": "호나우지뉴",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 141,
+                "position": "LW",
+                "nation": 54,
+                "upgrade": 8,
+                "pay": 34
+            },
+            "value": 1040000000,
             "probability": 0.0196026541993786
         },
         {
@@ -201,22 +201,7 @@
                 "upgrade": 9,
                 "pay": 32
             },
-            "value": 958000000,
-            "probability": 0.0196026541993786
-        },
-        {
-            "player": {
-                "id": 214101,
-                "name": "파울루 푸트리",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 139,
-                "position": "CAM",
-                "nation": 38,
-                "upgrade": 9,
-                "pay": 32
-            },
-            "value": 865000000,
+            "value": 1030000000,
             "probability": 0.0196026541993786
         },
         {
@@ -231,7 +216,22 @@
                 "upgrade": 8,
                 "pay": 35
             },
-            "value": 849000000,
+            "value": 954000000,
+            "probability": 0.0196026541993786
+        },
+        {
+            "player": {
+                "id": 214101,
+                "name": "파울루 푸트리",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 139,
+                "position": "CAM",
+                "nation": 38,
+                "upgrade": 9,
+                "pay": 32
+            },
+            "value": 903000000,
             "probability": 0.0196026541993786
         },
         {
@@ -246,7 +246,7 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 839000000,
+            "value": 848000000,
             "probability": 0.0196026541993786
         },
         {
@@ -261,7 +261,7 @@
                 "upgrade": 8,
                 "pay": 32
             },
-            "value": 637000000,
+            "value": 713000000,
             "probability": 0.0392053083987572
         },
         {
@@ -276,22 +276,7 @@
                 "upgrade": 9,
                 "pay": 33
             },
-            "value": 623000000,
-            "probability": 0.0392053083987572
-        },
-        {
-            "player": {
-                "id": 190042,
-                "name": "마라도나",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 141,
-                "position": "CAM",
-                "nation": 52,
-                "upgrade": 9,
-                "pay": 33
-            },
-            "value": 519000000,
+            "value": 597000000,
             "probability": 0.0392053083987572
         },
         {
@@ -306,38 +291,38 @@
                 "upgrade": 9,
                 "pay": 32
             },
-            "value": 489000000,
+            "value": 536000000,
             "probability": 0.0392053083987572
         },
         {
             "player": {
-                "id": 7826,
-                "name": "로빈 반페르시",
+                "id": 5419,
+                "name": "마이클 오언",
                 "season": "DR",
                 "season_no": 881,
-                "ovr": 141,
+                "ovr": 139,
                 "position": "ST",
-                "nation": 34,
-                "upgrade": 8,
-                "pay": 34
+                "nation": 14,
+                "upgrade": 9,
+                "pay": 32
             },
-            "value": 469000000,
+            "value": 503000000,
             "probability": 0.0392053083987572
         },
         {
             "player": {
-                "id": 5589,
-                "name": "루이스 피구",
+                "id": 214101,
+                "name": "파울루 푸트리",
                 "season": "DR",
                 "season_no": 881,
                 "ovr": 137,
-                "position": "RW",
+                "position": "CAM",
                 "nation": 38,
                 "upgrade": 8,
-                "pay": 33
+                "pay": 32
             },
-            "value": 414000000,
-            "probability": 0.0784106167975144
+            "value": 501000000,
+            "probability": 0.0392053083987572
         },
         {
             "player": {
@@ -356,6 +341,21 @@
         },
         {
             "player": {
+                "id": 190042,
+                "name": "마라도나",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 141,
+                "position": "CAM",
+                "nation": 52,
+                "upgrade": 9,
+                "pay": 33
+            },
+            "value": 394000000,
+            "probability": 0.0784106167975144
+        },
+        {
+            "player": {
                 "id": 10535,
                 "name": "차비",
                 "season": "DR",
@@ -366,53 +366,38 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 409000000,
+            "value": 392000000,
             "probability": 0.0784106167975144
         },
         {
             "player": {
-                "id": 5419,
-                "name": "마이클 오언",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 139,
-                "position": "ST",
-                "nation": 14,
-                "upgrade": 9,
-                "pay": 32
-            },
-            "value": 384000000,
-            "probability": 0.0784106167975144
-        },
-        {
-            "player": {
-                "id": 214101,
-                "name": "파울루 푸트리",
+                "id": 5589,
+                "name": "루이스 피구",
                 "season": "DR",
                 "season_no": 881,
                 "ovr": 137,
-                "position": "CAM",
+                "position": "RW",
                 "nation": 38,
                 "upgrade": 8,
-                "pay": 32
+                "pay": 33
             },
-            "value": 375000000,
+            "value": 357000000,
             "probability": 0.0784106167975144
         },
         {
             "player": {
-                "id": 254642,
-                "name": "페렌츠 푸스카스",
+                "id": 7826,
+                "name": "로빈 반페르시",
                 "season": "DR",
                 "season_no": 881,
-                "ovr": 142,
-                "position": "CF",
-                "nation": 23,
-                "upgrade": 9,
-                "pay": 32
+                "ovr": 141,
+                "position": "ST",
+                "nation": 34,
+                "upgrade": 8,
+                "pay": 34
             },
-            "value": 310000000,
-            "probability": 0.058807962598135796
+            "value": 340000000,
+            "probability": 0.0784106167975144
         },
         {
             "player": {
@@ -426,52 +411,7 @@
                 "upgrade": 8,
                 "pay": 32
             },
-            "value": 290000000,
-            "probability": 0.058807962598135796
-        },
-        {
-            "player": {
-                "id": 164859,
-                "name": "시오 월콧",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 137,
-                "position": "RW",
-                "nation": 14,
-                "upgrade": 9,
-                "pay": 31
-            },
-            "value": 276000000,
-            "probability": 0.058807962598135796
-        },
-        {
-            "player": {
-                "id": 186627,
-                "name": "마리오 발로텔리",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 135,
-                "position": "ST",
-                "nation": 27,
-                "upgrade": 8,
-                "pay": 31
-            },
-            "value": 270000000,
-            "probability": 0.058807962598135796
-        },
-        {
-            "player": {
-                "id": 5479,
-                "name": "카시야스",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 141,
-                "position": "GK",
-                "nation": 45,
-                "upgrade": 9,
-                "pay": 29
-            },
-            "value": 260000000,
+            "value": 331000000,
             "probability": 0.058807962598135796
         },
         {
@@ -486,7 +426,82 @@
                 "upgrade": 9,
                 "pay": 33
             },
-            "value": 253000000,
+            "value": 293000000,
+            "probability": 0.058807962598135796
+        },
+        {
+            "player": {
+                "id": 254642,
+                "name": "페렌츠 푸스카스",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 142,
+                "position": "CF",
+                "nation": 23,
+                "upgrade": 9,
+                "pay": 32
+            },
+            "value": 280000000,
+            "probability": 0.058807962598135796
+        },
+        {
+            "player": {
+                "id": 5419,
+                "name": "마이클 오언",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 137,
+                "position": "ST",
+                "nation": 14,
+                "upgrade": 8,
+                "pay": 32
+            },
+            "value": 254000000,
+            "probability": 0.058807962598135796
+        },
+        {
+            "player": {
+                "id": 164859,
+                "name": "시오 월콧",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 137,
+                "position": "RW",
+                "nation": 14,
+                "upgrade": 9,
+                "pay": 31
+            },
+            "value": 209000000,
+            "probability": 0.058807962598135796
+        },
+        {
+            "player": {
+                "id": 186627,
+                "name": "마리오 발로텔리",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 135,
+                "position": "ST",
+                "nation": 27,
+                "upgrade": 8,
+                "pay": 31
+            },
+            "value": 208000000,
+            "probability": 1.9602654199379998e-06
+        },
+        {
+            "player": {
+                "id": 5479,
+                "name": "카시야스",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 141,
+                "position": "GK",
+                "nation": 45,
+                "upgrade": 9,
+                "pay": 29
+            },
+            "value": 204000000,
             "probability": 1.9602654199379998e-06
         },
         {
@@ -501,7 +516,7 @@
                 "upgrade": 8,
                 "pay": 33
             },
-            "value": 201000000,
+            "value": 196000000,
             "probability": 1.9602654199379998e-06
         },
         {
@@ -516,37 +531,22 @@
                 "upgrade": 8,
                 "pay": 34
             },
-            "value": 192000000,
+            "value": 190000000,
             "probability": 1.9602654199379998e-06
         },
         {
             "player": {
-                "id": 5419,
-                "name": "마이클 오언",
+                "id": 13743,
+                "name": "스티븐 제라드",
                 "season": "DR",
                 "season_no": 881,
-                "ovr": 137,
-                "position": "ST",
+                "ovr": 138,
+                "position": "RM",
                 "nation": 14,
-                "upgrade": 8,
+                "upgrade": 9,
                 "pay": 32
             },
-            "value": 170000000,
-            "probability": 1.9602654199379998e-06
-        },
-        {
-            "player": {
-                "id": 164859,
-                "name": "시오 월콧",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 135,
-                "position": "RW",
-                "nation": 14,
-                "upgrade": 8,
-                "pay": 31
-            },
-            "value": 169000000,
+            "value": 173000000,
             "probability": 1.9602654199379998e-06
         }
     ]
