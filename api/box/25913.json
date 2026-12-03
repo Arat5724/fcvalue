@@ -1,0 +1,63 @@
+{
+    "type": "box",
+    "id": "25913",
+    "name": "[11강 or BP] 반반 상자",
+    "image": null,
+    "expectedBp": 1621609768.5658524,
+    "expectedValue": {
+        "bp_player": 1121609768.5658524,
+        "bp_card": 500000000.0
+    },
+    "expectedBp1": 1621609768.5658524,
+    "expectedValue1": {
+        "bp_player": 1121609768.5658524,
+        "bp_card": 500000000.0
+    },
+    "percentile": {
+        "0": 297000000000,
+        "1": 3930000000,
+        "2": 3580000000,
+        "5": 3090000000,
+        "10": 2480000000,
+        "20": 2230000000,
+        "30": 1990000000,
+        "40": 1820000000,
+        "50": 1640000000,
+        "60": 1000000000,
+        "70": 1000000000,
+        "80": 1000000000,
+        "90": 1000000000,
+        "100": 1000000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25894",
+                "name": "26UP, DR, UC, 26KB Top Price 160 선수팩 (11강, 118+)",
+                "image": null,
+                "expectedBp": 2243219537.131705,
+                "expectedValue": {
+                    "bp_player": 2243219537.131705
+                }
+            },
+            "amount": 1,
+            "probability": 0.5
+        },
+        {
+            "item": {
+                "type": "bp",
+                "id": "25816",
+                "name": "BP 카드 10억",
+                "image": null,
+                "expectedBp": 1000000000.0,
+                "expectedValue": {
+                    "bp_card": 1000000000.0
+                }
+            },
+            "amount": 1,
+            "probability": 0.5
+        }
+    ],
+    "additionalInfoWithAmount": null
+}

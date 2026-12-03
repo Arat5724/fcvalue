@@ -1,0 +1,61 @@
+{
+    "type": "box",
+    "id": "25920",
+    "name": "[스페셜S] DR 8~10강 상자",
+    "image": null,
+    "expectedBp": 417084282.6095832,
+    "expectedValue": {
+        "bp_player": 417084282.6095832
+    },
+    "expectedBp1": 417084282.6095832,
+    "expectedValue1": {
+        "bp_player": 417084282.6095832
+    },
+    "percentile": {
+        "0": 14900000000,
+        "1": 870000000,
+        "2": 849000000,
+        "5": 839000000,
+        "10": 637000000,
+        "20": 519000000,
+        "30": 469000000,
+        "40": 410000000,
+        "50": 409000000,
+        "60": 375000000,
+        "70": 310000000,
+        "80": 270000000,
+        "90": 253000000,
+        "100": 45000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25865",
+                "name": "DR Top Price 33 선수팩 (10강)",
+                "image": null,
+                "expectedBp": 590452908.0377687,
+                "expectedValue": {
+                    "bp_player": 590452908.0377687
+                }
+            },
+            "amount": 1,
+            "probability": 0.07
+        },
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25866",
+                "name": "DR Top Price 50 선수팩 (8~9강)",
+                "image": null,
+                "expectedBp": 404035031.23326814,
+                "expectedValue": {
+                    "bp_player": 404035031.23326814
+                }
+            },
+            "amount": 1,
+            "probability": 0.93
+        }
+    ],
+    "additionalInfoWithAmount": null
+}

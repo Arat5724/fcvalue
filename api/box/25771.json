@@ -1,0 +1,77 @@
+{
+    "type": "box",
+    "id": "25771",
+    "name": "[열쇠 1개] 선수팩 or BP 상자",
+    "image": null,
+    "expectedBp": 12051917.068440353,
+    "expectedValue": {
+        "bp_player": 8851917.068440353,
+        "bp_card": 3200000.0
+    },
+    "expectedBp1": 12051917.068440353,
+    "expectedValue1": {
+        "bp_player": 8851917.068440353,
+        "bp_card": 3200000.0
+    },
+    "percentile": {
+        "0": 15700000000,
+        "1": 28300000,
+        "2": 27700000,
+        "5": 26600000,
+        "10": 18900000,
+        "20": 18000000,
+        "30": 13700000,
+        "40": 12900000,
+        "50": 12000000,
+        "60": 8100000,
+        "70": 8000000,
+        "80": 7380000,
+        "90": 4000000,
+        "100": 4000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25735",
+                "name": "[열쇠 1개] DR, 26KB 포함 Top Price 120 (1~6강, 119+)",
+                "image": null,
+                "expectedBp": 8276901.176328475,
+                "expectedValue": {
+                    "bp_player": 8276901.176328475
+                }
+            },
+            "amount": 1,
+            "probability": 0.2
+        },
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25736",
+                "name": "[열쇠 1개] SPT 포함 Top Price 350 (1~8강, 115+)",
+                "image": null,
+                "expectedBp": 17991342.082936645,
+                "expectedValue": {
+                    "bp_player": 17991342.082936645
+                }
+            },
+            "amount": 1,
+            "probability": 0.4
+        },
+        {
+            "item": {
+                "type": "bp",
+                "id": "25764",
+                "name": "[열쇠 1개] 행운의 BP 카드 (400만~1200만)",
+                "image": null,
+                "expectedBp": 8000000.0,
+                "expectedValue": {
+                    "bp_card": 8000000.0
+                }
+            },
+            "amount": 1,
+            "probability": 0.4
+        }
+    ],
+    "additionalInfoWithAmount": null
+}

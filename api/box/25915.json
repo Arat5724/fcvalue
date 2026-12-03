@@ -1,0 +1,63 @@
+{
+    "type": "box",
+    "id": "25915",
+    "name": "DR, 26KB 8~11강 + 30억 BP",
+    "image": null,
+    "expectedBp": 6332901299.661729,
+    "expectedValue": {
+        "bp_player": 3332901299.661729,
+        "bp_card": 3000000000.0
+    },
+    "expectedBp1": 6332901299.661729,
+    "expectedValue1": {
+        "bp_player": 3332901299.661729,
+        "bp_card": 3000000000.0
+    },
+    "percentile": {
+        "0": 96100000000,
+        "1": 9050000000,
+        "2": 8730000000,
+        "5": 7540000000,
+        "10": 7430000000,
+        "20": 6750000000,
+        "30": 6560000000,
+        "40": 6100000000,
+        "50": 6090000000,
+        "60": 6090000000,
+        "70": 6020000000,
+        "80": 5870000000,
+        "90": 5580000000,
+        "100": 5530000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25892",
+                "name": "DR, 26KB Top Price 40 선수팩 (8~11강)",
+                "image": null,
+                "expectedBp": 3332901299.661729,
+                "expectedValue": {
+                    "bp_player": 3332901299.661729
+                }
+            },
+            "amount": 1,
+            "probability": 1.0
+        },
+        {
+            "item": {
+                "type": "bp",
+                "id": "25904",
+                "name": "BP 카드 30억",
+                "image": null,
+                "expectedBp": 3000000000.0,
+                "expectedValue": {
+                    "bp_card": 3000000000.0
+                }
+            },
+            "amount": 1,
+            "probability": 1.0
+        }
+    ],
+    "additionalInfoWithAmount": null
+}
