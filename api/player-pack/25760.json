@@ -3,25 +3,25 @@
     "id": "25760",
     "name": "[열쇠 800개][1등급] ICON TM, DR 포함 Top Price 25 (11강, 120+)",
     "image": null,
-    "expectedBp": 84466403695.36026,
+    "expectedBp": 93497071894.25963,
     "expectedValue": {
-        "bp_player": 84466403695.36026
+        "bp_player": 93497071894.25963
     },
     "percentile": {
         "0": 391000000000,
         "1": 297000000000,
-        "2": 159000000000,
-        "5": 126000000000,
+        "2": 167000000000,
+        "5": 147000000000,
         "10": 126000000000,
-        "20": 94500000000,
-        "30": 76800000000,
-        "40": 76300000000,
-        "50": 74200000000,
-        "60": 68200000000,
-        "70": 67500000000,
-        "80": 66300000000,
-        "90": 61300000000,
-        "100": 54100000000
+        "20": 104000000000,
+        "30": 91600000000,
+        "40": 88200000000,
+        "50": 87500000000,
+        "60": 79300000000,
+        "70": 73600000000,
+        "80": 72200000000,
+        "90": 68900000000,
+        "100": 62200000000
     },
     "playerList": [
         {
@@ -66,23 +66,8 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 159000000000,
+            "value": 167000000000,
             "probability": 0.0260642896555787
-        },
-        {
-            "player": {
-                "id": 214100,
-                "name": "루드 굴리트",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 146,
-                "position": "CF",
-                "nation": 34,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 126000000000,
-            "probability": 0.0347523862074382
         },
         {
             "player": {
@@ -93,6 +78,21 @@
                 "ovr": 147,
                 "position": "ST",
                 "nation": 54,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 147000000000,
+            "probability": 0.0347523862074382
+        },
+        {
+            "player": {
+                "id": 214100,
+                "name": "루드 굴리트",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 146,
+                "position": "CF",
+                "nation": 34,
                 "upgrade": 11,
                 "pay": 34
             },
@@ -111,8 +111,23 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 120000000000,
+            "value": 122000000000,
             "probability": 0.0347523862074382
+        },
+        {
+            "player": {
+                "id": 54050,
+                "name": "웨인 루니",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 14,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 110000000000,
+            "probability": 0.0434404827592978
         },
         {
             "player": {
@@ -131,32 +146,17 @@
         },
         {
             "player": {
-                "id": 37576,
-                "name": "호나우두",
+                "id": 1625,
+                "name": "티에리 앙리",
                 "season": "DR",
                 "season_no": 881,
-                "ovr": 144,
+                "ovr": 146,
                 "position": "ST",
-                "nation": 54,
+                "nation": 18,
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 94500000000,
-            "probability": 0.0434404827592978
-        },
-        {
-            "player": {
-                "id": 54050,
-                "name": "웨인 루니",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 90000000000,
+            "value": 96800000000,
             "probability": 0.0434404827592978
         },
         {
@@ -171,22 +171,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 76800000000,
-            "probability": 0.0521285793111573
-        },
-        {
-            "player": {
-                "id": 138449,
-                "name": "카카",
-                "season": "UC",
-                "season_no": 877,
-                "ovr": 145,
-                "position": "CAM",
-                "nation": 54,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 76500000000,
+            "value": 91600000000,
             "probability": 0.0521285793111573
         },
         {
@@ -201,37 +186,37 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 76300000000,
+            "value": 91200000000,
+            "probability": 0.0521285793111573
+        },
+        {
+            "player": {
+                "id": 10264,
+                "name": "뤼트 반니스텔로이",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 34,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 88200000000,
             "probability": 0.0608166758630169
         },
         {
             "player": {
                 "id": 37576,
                 "name": "호나우두",
-                "season": "26FSL",
-                "season_no": 868,
-                "ovr": 143,
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 144,
                 "position": "ST",
                 "nation": 54,
                 "upgrade": 11,
-                "pay": 33
-            },
-            "value": 74200000000,
-            "probability": 0.0608166758630169
-        },
-        {
-            "player": {
-                "id": 1625,
-                "name": "티에리 앙리",
-                "season": "UC",
-                "season_no": 877,
-                "ovr": 146,
-                "position": "ST",
-                "nation": 18,
-                "upgrade": 11,
                 "pay": 34
             },
-            "value": 71000000000,
+            "value": 87500000000,
             "probability": 0.0608166758630169
         },
         {
@@ -246,37 +231,52 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 68200000000,
+            "value": 79500000000,
             "probability": 0.0608166758630169
         },
         {
             "player": {
-                "id": 173731,
-                "name": "가레스 베일",
+                "id": 31432,
+                "name": "디디에 드로그바",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 143,
-                "position": "LM",
-                "nation": 50,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 108,
                 "upgrade": 11,
-                "pay": 31
+                "pay": 33
             },
-            "value": 67700000000,
+            "value": 79300000000,
             "probability": 0.0608166758630169
         },
         {
             "player": {
-                "id": 165153,
-                "name": "카림 벤제마",
+                "id": 138449,
+                "name": "카카",
                 "season": "UC",
                 "season_no": 877,
-                "ovr": 146,
-                "position": "CF",
-                "nation": 18,
+                "ovr": 145,
+                "position": "CAM",
+                "nation": 54,
                 "upgrade": 11,
-                "pay": 34
+                "pay": 33
             },
-            "value": 67500000000,
+            "value": 77000000000,
+            "probability": 0.0608166758630169
+        },
+        {
+            "player": {
+                "id": 37576,
+                "name": "호나우두",
+                "season": "26FSL",
+                "season_no": 868,
+                "ovr": 143,
+                "position": "ST",
+                "nation": 54,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 73600000000,
             "probability": 0.0547350082767152
         },
         {
@@ -291,68 +291,38 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 66400000000,
+            "value": 72500000000,
             "probability": 0.0556038179319011
-        },
-        {
-            "player": {
-                "id": 10264,
-                "name": "뤼트 반니스텔로이",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 34,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 66300000000,
-            "probability": 0.0486533406904135
-        },
-        {
-            "player": {
-                "id": 231747,
-                "name": "킬리안 음바페",
-                "season": "PTG",
-                "season_no": 863,
-                "ovr": 143,
-                "position": "ST",
-                "nation": 18,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 65000000000,
-            "probability": 0.0417028634489258
-        },
-        {
-            "player": {
-                "id": 214100,
-                "name": "루드 굴리트",
-                "season": "26FSL",
-                "season_no": 868,
-                "ovr": 141,
-                "position": "CAM",
-                "nation": 34,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 61300000000,
-            "probability": 0.0347523862074382
         },
         {
             "player": {
                 "id": 41236,
                 "name": "즐라탄",
-                "season": "UC",
-                "season_no": 877,
+                "season": "ICONTM",
+                "season_no": 100,
                 "ovr": 145,
                 "position": "ST",
                 "nation": 46,
                 "upgrade": 11,
+                "pay": 33
+            },
+            "value": 72200000000,
+            "probability": 0.0486533406904135
+        },
+        {
+            "player": {
+                "id": 1625,
+                "name": "티에리 앙리",
+                "season": "UC",
+                "season_no": 877,
+                "ovr": 146,
+                "position": "ST",
+                "nation": 18,
+                "upgrade": 11,
                 "pay": 34
             },
-            "value": 59500000000,
-            "probability": 0.0312771475866944
+            "value": 72000000000,
+            "probability": 0.0417028634489258
         },
         {
             "player": {
@@ -366,37 +336,67 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 58000000000,
+            "value": 68900000000,
+            "probability": 0.0347523862074382
+        },
+        {
+            "player": {
+                "id": 165153,
+                "name": "카림 벤제마",
+                "season": "UC",
+                "season_no": 877,
+                "ovr": 146,
+                "position": "CF",
+                "nation": 18,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 68900000000,
+            "probability": 0.0312771475866944
+        },
+        {
+            "player": {
+                "id": 173731,
+                "name": "가레스 베일",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 143,
+                "position": "LM",
+                "nation": 50,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 67700000000,
             "probability": 0.0234578606900208
         },
         {
             "player": {
-                "id": 41236,
-                "name": "즐라탄",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
+                "id": 231747,
+                "name": "킬리안 음바페",
+                "season": "PTG",
+                "season_no": 863,
+                "ovr": 143,
                 "position": "ST",
-                "nation": 46,
+                "nation": 18,
                 "upgrade": 11,
-                "pay": 33
+                "pay": 31
             },
-            "value": 56000000000,
+            "value": 64000000000,
             "probability": 0.0156385737933472
         },
         {
             "player": {
-                "id": 31432,
-                "name": "디디에 드로그바",
+                "id": 138449,
+                "name": "카카",
                 "season": "ICONTM",
                 "season_no": 100,
                 "ovr": 145,
-                "position": "ST",
-                "nation": 108,
+                "position": "CAM",
+                "nation": 54,
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 54100000000,
+            "value": 62200000000,
             "probability": 0.0078192868966736
         }
     ]
