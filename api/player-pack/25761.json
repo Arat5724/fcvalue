@@ -3,25 +3,25 @@
     "id": "25761",
     "name": "[열쇠 800개] ICON TM Top Price 30 (11강, 122+)",
     "image": null,
-    "expectedBp": 71213163511.30888,
+    "expectedBp": 72278328894.24274,
     "expectedValue": {
-        "bp_player": 71213163511.30888
+        "bp_player": 72278328894.24274
     },
     "percentile": {
         "0": 391000000000,
-        "1": 105000000000,
-        "2": 105000000000,
-        "5": 104000000000,
-        "10": 101000000000,
+        "1": 111000000000,
+        "2": 111000000000,
+        "5": 105000000000,
+        "10": 104000000000,
         "20": 96000000000,
-        "30": 76100000000,
-        "40": 73000000000,
-        "50": 67400000000,
-        "60": 62800000000,
-        "70": 61600000000,
-        "80": 56000000000,
-        "90": 50000000000,
-        "100": 44200000000
+        "30": 83700000000,
+        "40": 74100000000,
+        "50": 69200000000,
+        "60": 62600000000,
+        "70": 57200000000,
+        "80": 55800000000,
+        "90": 48300000000,
+        "100": 43900000000
     },
     "playerList": [
         {
@@ -81,7 +81,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 133000000000,
+            "value": 139000000000,
             "probability": 0.000309087019277603
         },
         {
@@ -98,6 +98,21 @@
             },
             "value": 126000000000,
             "probability": 0.000309087019277603
+        },
+        {
+            "player": {
+                "id": 190043,
+                "name": "펠레",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 148,
+                "position": "CF",
+                "nation": 54,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 111000000000,
+            "probability": 0.0360601522490537
         },
         {
             "player": {
@@ -127,21 +142,6 @@
                 "pay": 33
             },
             "value": 104000000000,
-            "probability": 0.0360601522490537
-        },
-        {
-            "player": {
-                "id": 190043,
-                "name": "펠레",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 148,
-                "position": "CF",
-                "nation": 54,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 101000000000,
             "probability": 0.041211602570347
         },
         {
@@ -186,7 +186,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 88600000000,
+            "value": 93000000000,
             "probability": 0.0489387780522871
         },
         {
@@ -201,7 +201,7 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 76100000000,
+            "value": 83700000000,
             "probability": 0.0515145032129338
         },
         {
@@ -221,36 +221,6 @@
         },
         {
             "player": {
-                "id": 31432,
-                "name": "디디에 드로그바",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 108,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 73000000000,
-            "probability": 0.0515145032129338
-        },
-        {
-            "player": {
-                "id": 221162,
-                "name": "바티스투타",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": null,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 71400000000,
-            "probability": 0.0515145032129338
-        },
-        {
-            "player": {
                 "id": 1397,
                 "name": "지네딘 지단",
                 "season": "ICONTM",
@@ -261,8 +231,23 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 67400000000,
-            "probability": 0.0509993581808045
+            "value": 74100000000,
+            "probability": 0.0515145032129338
+        },
+        {
+            "player": {
+                "id": 31432,
+                "name": "디디에 드로그바",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 108,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 73400000000,
+            "probability": 0.0515145032129338
         },
         {
             "player": {
@@ -276,7 +261,7 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 62900000000,
+            "value": 69200000000,
             "probability": 0.0509993581808045
         },
         {
@@ -292,7 +277,7 @@
                 "pay": 32
             },
             "value": 62800000000,
-            "probability": 0.0453327628273818
+            "probability": 0.0509993581808045
         },
         {
             "player": {
@@ -322,21 +307,21 @@
                 "pay": 33
             },
             "value": 62200000000,
-            "probability": 0.043272182698864396
+            "probability": 0.0453327628273818
         },
         {
             "player": {
-                "id": 226764,
-                "name": "조지 베스트",
+                "id": 221162,
+                "name": "바티스투타",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 146,
-                "position": "RW",
-                "nation": 35,
+                "ovr": 145,
+                "position": "ST",
+                "nation": null,
                 "upgrade": 11,
-                "pay": 33
+                "pay": 32
             },
-            "value": 61600000000,
+            "value": 59800000000,
             "probability": 0.043272182698864396
         },
         {
@@ -352,7 +337,7 @@
                 "pay": 32
             },
             "value": 57200000000,
-            "probability": 0.0370904423133123
+            "probability": 0.043272182698864396
         },
         {
             "player": {
@@ -371,21 +356,6 @@
         },
         {
             "player": {
-                "id": 1114,
-                "name": "로베르토 바조",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 146,
-                "position": "CF",
-                "nation": 27,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 51500000000,
-            "probability": 0.033484427088407
-        },
-        {
-            "player": {
                 "id": 190048,
                 "name": "게르트 뮐러",
                 "season": "ICONTM",
@@ -396,8 +366,8 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 50700000000,
-            "probability": 0.033484427088407
+            "value": 55800000000,
+            "probability": 0.0370904423133123
         },
         {
             "player": {
@@ -411,7 +381,37 @@
                 "upgrade": 11,
                 "pay": 31
             },
-            "value": 50000000000,
+            "value": 55000000000,
+            "probability": 0.033484427088407
+        },
+        {
+            "player": {
+                "id": 226764,
+                "name": "조지 베스트",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 146,
+                "position": "RW",
+                "nation": 35,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 55000000000,
+            "probability": 0.033484427088407
+        },
+        {
+            "player": {
+                "id": 1114,
+                "name": "로베르토 바조",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 146,
+                "position": "CF",
+                "nation": 27,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 48300000000,
             "probability": 0.0278178317349843
         },
         {
@@ -461,17 +461,17 @@
         },
         {
             "player": {
-                "id": 82094,
-                "name": "제프 허스트",
+                "id": 13128,
+                "name": "안드리 셰우첸코",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 143,
+                "ovr": 145,
                 "position": "ST",
-                "nation": null,
+                "nation": 49,
                 "upgrade": 11,
-                "pay": 30
+                "pay": 33
             },
-            "value": 44200000000,
+            "value": 43900000000,
             "probability": 0.021636091349432198
         }
     ]
