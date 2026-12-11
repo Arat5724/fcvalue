@@ -1,0 +1,63 @@
+{
+    "type": "box",
+    "id": "25964",
+    "name": "26KB 11강 + 20억 BP",
+    "image": null,
+    "expectedBp": 3963378947.3684206,
+    "expectedValue": {
+        "bp_player": 1963378947.3684208,
+        "bp_card": 2000000000.0
+    },
+    "expectedBp1": 3963378947.3684206,
+    "expectedValue1": {
+        "bp_player": 1963378947.3684208,
+        "bp_card": 2000000000.0
+    },
+    "percentile": {
+        "0": 21900000000,
+        "1": 21900000000,
+        "2": 10530000000,
+        "5": 6380000000,
+        "10": 4720000000,
+        "20": 4340000000,
+        "30": 4000000000,
+        "40": 3410000000,
+        "50": 3400000000,
+        "60": 3310000000,
+        "70": 3040000000,
+        "80": 2936000000,
+        "90": 2818000000,
+        "100": 2676000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "player-pack",
+                "id": "25945",
+                "name": "26KB Top Price 35 선수팩 (11강)",
+                "image": null,
+                "expectedBp": 1963378947.3684208,
+                "expectedValue": {
+                    "bp_player": 1963378947.3684208
+                }
+            },
+            "amount": 1,
+            "probability": 1.0
+        },
+        {
+            "item": {
+                "type": "bp",
+                "id": "25902",
+                "name": "BP 카드 20억",
+                "image": null,
+                "expectedBp": 2000000000.0,
+                "expectedValue": {
+                    "bp_card": 2000000000.0
+                }
+            },
+            "amount": 1,
+            "probability": 1.0
+        }
+    ],
+    "additionalInfoWithAmount": null
+}
