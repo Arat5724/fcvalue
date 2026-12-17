@@ -1,0 +1,64 @@
+{
+    "type": "general-product",
+    "id": "44762",
+    "name": "[쓸돌] 행운의 BP 카드 (5000만~1.5억)",
+    "image": "/assets/image/item/200342119_s.png",
+    "price": 990,
+    "efficiency": 9848.484848484848,
+    "expectedBp": 97500000.0,
+    "expectedValue": {
+        "bp_card": 97500000.0,
+        "[블랙페스타] 쓸돌 코인": 2
+    },
+    "efficiency1": 9848.484848484848,
+    "expectedBp1": 97500000.0,
+    "expectedValue1": {
+        "bp_card": 97500000.0,
+        "[블랙페스타] 쓸돌 코인": 2
+    },
+    "percentile": {
+        "0": 150000000,
+        "1": 150000000,
+        "2": 150000000,
+        "5": 150000000,
+        "10": 150000000,
+        "20": 120000000,
+        "30": 120000000,
+        "40": 100000000,
+        "50": 100000000,
+        "60": 100000000,
+        "70": 80000000,
+        "80": 80000000,
+        "90": 50000000,
+        "100": 50000000
+    },
+    "itemList": [
+        {
+            "item": {
+                "type": "bp",
+                "id": "25981",
+                "name": "행운의 BP 카드 (5000만~1.5억)",
+                "image": "/assets/image/item/200342119_s.png",
+                "expectedBp": 97500000.0,
+                "expectedValue": {
+                    "bp_card": 97500000.0
+                }
+            },
+            "amount": 1
+        },
+        {
+            "item": {
+                "type": "other",
+                "id": -1,
+                "name": "[블랙페스타] 쓸돌 코인",
+                "image": "/assets/image/item/201802837_s.png",
+                "expectedBp": 0,
+                "expectedValue": {
+                    "[블랙페스타] 쓸돌 코인": 1
+                }
+            },
+            "amount": 2
+        }
+    ],
+    "additionalInfoWithAmount": null
+}
