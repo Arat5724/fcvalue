@@ -3,25 +3,25 @@
     "id": "25931",
     "name": "DR Top Price 30 선수팩 (8~11강)",
     "image": null,
-    "expectedBp": 6158485198.000766,
+    "expectedBp": 6157742748.515526,
     "expectedValue": {
-        "bp_player": 6158485198.000766
+        "bp_player": 6157742748.515526
     },
     "percentile": {
-        "0": 140000000000,
-        "1": 12100000000,
-        "2": 12100000000,
-        "5": 11100000000,
-        "10": 9910000000,
-        "20": 8650000000,
-        "30": 8620000000,
-        "40": 5100000000,
-        "50": 4720000000,
-        "60": 4530000000,
-        "70": 4300000000,
-        "80": 4060000000,
-        "90": 3630000000,
-        "100": 2830000000
+        "0": 145000000000,
+        "1": 12600000000,
+        "2": 12600000000,
+        "5": 10300000000,
+        "10": 9430000000,
+        "20": 9000000000,
+        "30": 8030000000,
+        "40": 5140000000,
+        "50": 4910000000,
+        "60": 4620000000,
+        "70": 4380000000,
+        "80": 4330000000,
+        "90": 3660000000,
+        "100": 2910000000
     },
     "playerList": [
         {
@@ -36,7 +36,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 140000000000,
+            "value": 145000000000,
             "probability": 8.543722499893e-06
         },
         {
@@ -51,7 +51,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 79900000000,
+            "value": 80000000000,
             "probability": 1.7087444999786e-05
         },
         {
@@ -66,23 +66,8 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 46200000000,
+            "value": 45700000000,
             "probability": 2.563116749968e-05
-        },
-        {
-            "player": {
-                "id": 247703,
-                "name": "이언 러시",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 50,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 40000000000,
-            "probability": 3.4174889999573e-05
         },
         {
             "player": {
@@ -96,7 +81,22 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 33600000000,
+            "value": 39000000000,
+            "probability": 3.4174889999573e-05
+        },
+        {
+            "player": {
+                "id": 247703,
+                "name": "이언 러시",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 50,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 38700000000,
             "probability": 4.2718612499466e-05
         },
         {
@@ -111,7 +111,7 @@
                 "upgrade": 11,
                 "pay": 35
             },
-            "value": 29000000000,
+            "value": 28400000000,
             "probability": 5.1262334999359e-05
         },
         {
@@ -126,7 +126,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 28200000000,
+            "value": 25600000000,
             "probability": 5.9806057499252e-05
         },
         {
@@ -141,7 +141,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 21600000000,
+            "value": 21900000000,
             "probability": 6.8349779999146e-05
         },
         {
@@ -156,7 +156,7 @@
                 "upgrade": 10,
                 "pay": 34
             },
-            "value": 17700000000,
+            "value": 17400000000,
             "probability": 7.6893502499039e-05
         },
         {
@@ -171,7 +171,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 14400000000,
+            "value": 14000000000,
             "probability": 0.0085437224998932
         },
         {
@@ -186,38 +186,8 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 12100000000,
+            "value": 12600000000,
             "probability": 0.0170874449997864
-        },
-        {
-            "player": {
-                "id": 37576,
-                "name": "호나우두",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 142,
-                "position": "ST",
-                "nation": 54,
-                "upgrade": 10,
-                "pay": 34
-            },
-            "value": 11100000000,
-            "probability": 0.0256311674996796
-        },
-        {
-            "player": {
-                "id": 54050,
-                "name": "웨인 루니",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 143,
-                "position": "CF",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 10100000000,
-            "probability": 0.0341748899995728
         },
         {
             "player": {
@@ -231,8 +201,23 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 9910000000,
-            "probability": 0.042718612499466
+            "value": 10300000000,
+            "probability": 0.0256311674996796
+        },
+        {
+            "player": {
+                "id": 37576,
+                "name": "호나우두",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 142,
+                "position": "ST",
+                "nation": 54,
+                "upgrade": 10,
+                "pay": 34
+            },
+            "value": 10100000000,
+            "probability": 0.0341748899995728
         },
         {
             "player": {
@@ -246,7 +231,22 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 9610000000,
+            "value": 9430000000,
+            "probability": 0.042718612499466
+        },
+        {
+            "player": {
+                "id": 54050,
+                "name": "웨인 루니",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 143,
+                "position": "CF",
+                "nation": 14,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 9330000000,
             "probability": 0.0512623349993592
         },
         {
@@ -261,7 +261,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 8650000000,
+            "value": 9000000000,
             "probability": 0.0598060574992524
         },
         {
@@ -276,7 +276,7 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 8620000000,
+            "value": 8030000000,
             "probability": 0.0683497799991456
         },
         {
@@ -291,7 +291,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 7470000000,
+            "value": 7460000000,
             "probability": 0.0768935024990388
         },
         {
@@ -306,7 +306,7 @@
                 "upgrade": 8,
                 "pay": 34
             },
-            "value": 5100000000,
+            "value": 5140000000,
             "probability": 0.0768935024990388
         },
         {
@@ -321,37 +321,7 @@
                 "upgrade": 10,
                 "pay": 34
             },
-            "value": 4720000000,
-            "probability": 0.0768935024990388
-        },
-        {
-            "player": {
-                "id": 186627,
-                "name": "마리오 발로텔리",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 141,
-                "position": "ST",
-                "nation": 27,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 4530000000,
-            "probability": 0.0768935024990388
-        },
-        {
-            "player": {
-                "id": 49072,
-                "name": "디에고 포를란",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 142,
-                "position": "ST",
-                "nation": 60,
-                "upgrade": 11,
-                "pay": 31
-            },
-            "value": 4350000000,
+            "value": 4910000000,
             "probability": 0.0768935024990388
         },
         {
@@ -366,7 +336,37 @@
                 "upgrade": 10,
                 "pay": 33
             },
-            "value": 4300000000,
+            "value": 4620000000,
+            "probability": 0.0768935024990388
+        },
+        {
+            "player": {
+                "id": 186627,
+                "name": "마리오 발로텔리",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 141,
+                "position": "ST",
+                "nation": 27,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 4450000000,
+            "probability": 0.0768935024990388
+        },
+        {
+            "player": {
+                "id": 49072,
+                "name": "디에고 포를란",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 142,
+                "position": "ST",
+                "nation": 60,
+                "upgrade": 11,
+                "pay": 31
+            },
+            "value": 4380000000,
             "probability": 0.0683497799991456
         },
         {
@@ -381,23 +381,8 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 4060000000,
+            "value": 4330000000,
             "probability": 0.0598060574992524
-        },
-        {
-            "player": {
-                "id": 254642,
-                "name": "페렌츠 푸스카스",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 146,
-                "position": "CF",
-                "nation": 23,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 3780000000,
-            "probability": 0.0512623349993592
         },
         {
             "player": {
@@ -411,7 +396,22 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 3630000000,
+            "value": 3690000000,
+            "probability": 0.0512623349993592
+        },
+        {
+            "player": {
+                "id": 254642,
+                "name": "페렌츠 푸스카스",
+                "season": "DR",
+                "season_no": 881,
+                "ovr": 146,
+                "position": "CF",
+                "nation": 23,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 3660000000,
             "probability": 0.042718612499466
         },
         {
@@ -426,7 +426,7 @@
                 "upgrade": 9,
                 "pay": 34
             },
-            "value": 3500000000,
+            "value": 3490000000,
             "probability": 0.0341748899995728
         },
         {
@@ -441,7 +441,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 2880000000,
+            "value": 3330000000,
             "probability": 0.0256311674996796
         },
         {
@@ -456,22 +456,22 @@
                 "upgrade": 10,
                 "pay": 34
             },
-            "value": 2840000000,
+            "value": 3260000000,
             "probability": 0.0170874449997864
         },
         {
             "player": {
-                "id": 173210,
-                "name": "클라우디오 마르키시오",
+                "id": 37576,
+                "name": "호나우두",
                 "season": "DR",
                 "season_no": 881,
-                "ovr": 142,
-                "position": "CM",
-                "nation": 27,
-                "upgrade": 11,
-                "pay": 30
+                "ovr": 138,
+                "position": "ST",
+                "nation": 54,
+                "upgrade": 8,
+                "pay": 34
             },
-            "value": 2830000000,
+            "value": 2910000000,
             "probability": 0.0085437224998932
         }
     ]
