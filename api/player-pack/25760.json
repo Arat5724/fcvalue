@@ -3,25 +3,25 @@
     "id": "25760",
     "name": "[열쇠 800개][1등급] ICON TM, DR 포함 Top Price 25 (11강, 120+)",
     "image": null,
-    "expectedBp": 132273786944.0672,
+    "expectedBp": 146131040301.38663,
     "expectedValue": {
-        "bp_player": 132273786944.0672
+        "bp_player": 146131040301.38663
     },
     "percentile": {
         "0": 420000000000,
         "1": 273000000000,
-        "2": 235000000000,
-        "5": 209000000000,
-        "10": 202000000000,
-        "20": 157000000000,
-        "30": 145000000000,
-        "40": 138000000000,
-        "50": 130000000000,
-        "60": 108000000000,
+        "2": 257000000000,
+        "5": 235000000000,
+        "10": 212000000000,
+        "20": 207000000000,
+        "30": 164000000000,
+        "40": 145000000000,
+        "50": 143000000000,
+        "60": 105000000000,
         "70": 101000000000,
-        "80": 96000000000,
-        "90": 86600000000,
-        "100": 76400000000
+        "80": 96100000000,
+        "90": 90200000000,
+        "100": 82000000000
     },
     "playerList": [
         {
@@ -56,6 +56,21 @@
         },
         {
             "player": {
+                "id": 190043,
+                "name": "펠레",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 148,
+                "position": "CF",
+                "nation": 54,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 257000000000,
+            "probability": 0.0260642896555787
+        },
+        {
+            "player": {
                 "id": 20801,
                 "name": "크리스티아누 호날두",
                 "season": "UC",
@@ -67,51 +82,21 @@
                 "pay": 34
             },
             "value": 235000000000,
-            "probability": 0.0260642896555787
-        },
-        {
-            "player": {
-                "id": 9676,
-                "name": "사뮈엘 에토",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 103,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 209000000000,
             "probability": 0.0347523862074382
         },
         {
             "player": {
-                "id": 243075,
-                "name": "루메니게",
+                "id": 214100,
+                "name": "루드 굴리트",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 147,
-                "position": "RW",
-                "nation": null,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 202000000000,
-            "probability": 0.0347523862074382
-        },
-        {
-            "player": {
-                "id": 190043,
-                "name": "펠레",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 148,
+                "ovr": 146,
                 "position": "CF",
-                "nation": 54,
+                "nation": 34,
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 178000000000,
+            "value": 212000000000,
             "probability": 0.0347523862074382
         },
         {
@@ -126,37 +111,22 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 169000000000,
-            "probability": 0.0434404827592978
+            "value": 211000000000,
+            "probability": 0.0347523862074382
         },
         {
             "player": {
-                "id": 20801,
-                "name": "크리스티아누 호날두",
-                "season": "WS",
-                "season_no": 848,
-                "ovr": 143,
-                "position": "ST",
-                "nation": 38,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 157000000000,
-            "probability": 0.0434404827592978
-        },
-        {
-            "player": {
-                "id": 214100,
-                "name": "루드 굴리트",
+                "id": 9676,
+                "name": "사뮈엘 에토",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 146,
-                "position": "CF",
-                "nation": 34,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 103,
                 "upgrade": 11,
-                "pay": 34
+                "pay": 32
             },
-            "value": 153000000000,
+            "value": 209000000000,
             "probability": 0.0434404827592978
         },
         {
@@ -171,7 +141,52 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 145000000000,
+            "value": 207000000000,
+            "probability": 0.0434404827592978
+        },
+        {
+            "player": {
+                "id": 243075,
+                "name": "루메니게",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 147,
+                "position": "RW",
+                "nation": null,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 202000000000,
+            "probability": 0.0434404827592978
+        },
+        {
+            "player": {
+                "id": 138449,
+                "name": "카카",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "CAM",
+                "nation": 54,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 164000000000,
+            "probability": 0.0521285793111573
+        },
+        {
+            "player": {
+                "id": 20801,
+                "name": "크리스티아누 호날두",
+                "season": "WS",
+                "season_no": 848,
+                "ovr": 143,
+                "position": "ST",
+                "nation": 38,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 159000000000,
             "probability": 0.0521285793111573
         },
         {
@@ -187,7 +202,22 @@
                 "pay": 34
             },
             "value": 145000000000,
-            "probability": 0.0521285793111573
+            "probability": 0.0608166758630169
+        },
+        {
+            "player": {
+                "id": 192181,
+                "name": "마르코 반바스텐",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 147,
+                "position": "ST",
+                "nation": 34,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 143000000000,
+            "probability": 0.0608166758630169
         },
         {
             "player": {
@@ -206,32 +236,17 @@
         },
         {
             "player": {
-                "id": 192181,
-                "name": "마르코 반바스텐",
+                "id": 190042,
+                "name": "마라도나",
                 "season": "ICONTM",
                 "season_no": 100,
-                "ovr": 147,
-                "position": "ST",
-                "nation": 34,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 130000000000,
-            "probability": 0.0608166758630169
-        },
-        {
-            "player": {
-                "id": 138449,
-                "name": "카카",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
+                "ovr": 148,
                 "position": "CAM",
-                "nation": 54,
+                "nation": 52,
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 117000000000,
+            "value": 105000000000,
             "probability": 0.0608166758630169
         },
         {
@@ -246,22 +261,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 108000000000,
-            "probability": 0.0608166758630169
-        },
-        {
-            "player": {
-                "id": 190042,
-                "name": "마라도나",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 148,
-                "position": "CAM",
-                "nation": 52,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 102000000000,
+            "value": 104000000000,
             "probability": 0.0608166758630169
         },
         {
@@ -281,6 +281,21 @@
         },
         {
             "player": {
+                "id": 5589,
+                "name": "루이스 피구",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "RW",
+                "nation": 38,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 101000000000,
+            "probability": 0.0556038179319011
+        },
+        {
+            "player": {
                 "id": 41236,
                 "name": "즐라탄",
                 "season": "ICONTM",
@@ -291,38 +306,8 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 98000000000,
-            "probability": 0.0556038179319011
-        },
-        {
-            "player": {
-                "id": 1397,
-                "name": "지네딘 지단",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 147,
-                "position": "CAM",
-                "nation": 18,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 96000000000,
+            "value": 96100000000,
             "probability": 0.0486533406904135
-        },
-        {
-            "player": {
-                "id": 190048,
-                "name": "게르트 뮐러",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 147,
-                "position": "ST",
-                "nation": 21,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 88000000000,
-            "probability": 0.0417028634489258
         },
         {
             "player": {
@@ -336,7 +321,22 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 86600000000,
+            "value": 91000000000,
+            "probability": 0.0417028634489258
+        },
+        {
+            "player": {
+                "id": 1397,
+                "name": "지네딘 지단",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 147,
+                "position": "CAM",
+                "nation": 18,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 90200000000,
             "probability": 0.0347523862074382
         },
         {
@@ -351,8 +351,23 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 86000000000,
+            "value": 88700000000,
             "probability": 0.0312771475866944
+        },
+        {
+            "player": {
+                "id": 190048,
+                "name": "게르트 뮐러",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 147,
+                "position": "ST",
+                "nation": 21,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 87000000000,
+            "probability": 0.0234578606900208
         },
         {
             "player": {
@@ -366,8 +381,8 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 83500000000,
-            "probability": 0.0234578606900208
+            "value": 84000000000,
+            "probability": 0.0156385737933472
         },
         {
             "player": {
@@ -381,22 +396,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 80000000000,
-            "probability": 0.0156385737933472
-        },
-        {
-            "player": {
-                "id": 37576,
-                "name": "호나우두",
-                "season": "DR",
-                "season_no": 881,
-                "ovr": 144,
-                "position": "ST",
-                "nation": 54,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 76400000000,
+            "value": 82000000000,
             "probability": 0.0078192868966736
         }
     ]
