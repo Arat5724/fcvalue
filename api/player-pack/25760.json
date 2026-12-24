@@ -3,25 +3,25 @@
     "id": "25760",
     "name": "[열쇠 800개][1등급] ICON TM, DR 포함 Top Price 25 (11강, 120+)",
     "image": null,
-    "expectedBp": 146131040301.38663,
+    "expectedBp": 148932519640.9627,
     "expectedValue": {
-        "bp_player": 146131040301.38663
+        "bp_player": 148932519640.9627
     },
     "percentile": {
-        "0": 420000000000,
+        "0": 450000000000,
         "1": 273000000000,
         "2": 257000000000,
         "5": 235000000000,
         "10": 212000000000,
         "20": 207000000000,
         "30": 164000000000,
-        "40": 145000000000,
-        "50": 143000000000,
-        "60": 105000000000,
-        "70": 101000000000,
-        "80": 96100000000,
-        "90": 90200000000,
-        "100": 82000000000
+        "40": 159000000000,
+        "50": 145000000000,
+        "60": 115000000000,
+        "70": 111000000000,
+        "80": 98500000000,
+        "90": 90000000000,
+        "100": 81700000000
     },
     "playerList": [
         {
@@ -36,7 +36,7 @@
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 420000000000,
+            "value": 450000000000,
             "probability": 8.6880965519e-08
         },
         {
@@ -176,6 +176,21 @@
         },
         {
             "player": {
+                "id": 192181,
+                "name": "마르코 반바스텐",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 147,
+                "position": "ST",
+                "nation": 34,
+                "upgrade": 11,
+                "pay": 34
+            },
+            "value": 164000000000,
+            "probability": 0.0521285793111573
+        },
+        {
+            "player": {
                 "id": 20801,
                 "name": "크리스티아누 호날두",
                 "season": "WS",
@@ -187,7 +202,7 @@
                 "pay": 33
             },
             "value": 159000000000,
-            "probability": 0.0521285793111573
+            "probability": 0.0608166758630169
         },
         {
             "player": {
@@ -206,21 +221,6 @@
         },
         {
             "player": {
-                "id": 192181,
-                "name": "마르코 반바스텐",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 147,
-                "position": "ST",
-                "nation": 34,
-                "upgrade": 11,
-                "pay": 34
-            },
-            "value": 143000000000,
-            "probability": 0.0608166758630169
-        },
-        {
-            "player": {
                 "id": 242519,
                 "name": "에우제비우",
                 "season": "ICONTM",
@@ -231,22 +231,7 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 138000000000,
-            "probability": 0.0608166758630169
-        },
-        {
-            "player": {
-                "id": 190042,
-                "name": "마라도나",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 148,
-                "position": "CAM",
-                "nation": 52,
-                "upgrade": 11,
-                "pay": 33
-            },
-            "value": 105000000000,
+            "value": 131000000000,
             "probability": 0.0608166758630169
         },
         {
@@ -261,38 +246,8 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 104000000000,
+            "value": 115000000000,
             "probability": 0.0608166758630169
-        },
-        {
-            "player": {
-                "id": 54050,
-                "name": "웨인 루니",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "ST",
-                "nation": 14,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 101000000000,
-            "probability": 0.0547350082767152
-        },
-        {
-            "player": {
-                "id": 5589,
-                "name": "루이스 피구",
-                "season": "ICONTM",
-                "season_no": 100,
-                "ovr": 145,
-                "position": "RW",
-                "nation": 38,
-                "upgrade": 11,
-                "pay": 32
-            },
-            "value": 101000000000,
-            "probability": 0.0556038179319011
         },
         {
             "player": {
@@ -306,23 +261,53 @@
                 "upgrade": 11,
                 "pay": 33
             },
-            "value": 96100000000,
-            "probability": 0.0486533406904135
+            "value": 112000000000,
+            "probability": 0.0608166758630169
         },
         {
             "player": {
-                "id": 10264,
-                "name": "뤼트 반니스텔로이",
+                "id": 5589,
+                "name": "루이스 피구",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "RW",
+                "nation": 38,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 111000000000,
+            "probability": 0.0547350082767152
+        },
+        {
+            "player": {
+                "id": 190042,
+                "name": "마라도나",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 148,
+                "position": "CAM",
+                "nation": 52,
+                "upgrade": 11,
+                "pay": 33
+            },
+            "value": 104000000000,
+            "probability": 0.0556038179319011
+        },
+        {
+            "player": {
+                "id": 54050,
+                "name": "웨인 루니",
                 "season": "ICONTM",
                 "season_no": 100,
                 "ovr": 145,
                 "position": "ST",
-                "nation": 34,
+                "nation": 14,
                 "upgrade": 11,
                 "pay": 32
             },
-            "value": 91000000000,
-            "probability": 0.0417028634489258
+            "value": 98500000000,
+            "probability": 0.0486533406904135
         },
         {
             "player": {
@@ -336,7 +321,22 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 90200000000,
+            "value": 92100000000,
+            "probability": 0.0417028634489258
+        },
+        {
+            "player": {
+                "id": 10264,
+                "name": "뤼트 반니스텔로이",
+                "season": "ICONTM",
+                "season_no": 100,
+                "ovr": 145,
+                "position": "ST",
+                "nation": 34,
+                "upgrade": 11,
+                "pay": 32
+            },
+            "value": 90000000000,
             "probability": 0.0347523862074382
         },
         {
@@ -366,7 +366,7 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 87000000000,
+            "value": 88000000000,
             "probability": 0.0234578606900208
         },
         {
@@ -381,22 +381,22 @@
                 "upgrade": 11,
                 "pay": 34
             },
-            "value": 84000000000,
+            "value": 84500000000,
             "probability": 0.0156385737933472
         },
         {
             "player": {
-                "id": 153079,
-                "name": "세르히오 아구에로",
+                "id": 13128,
+                "name": "안드리 셰우첸코",
                 "season": "ICONTM",
                 "season_no": 100,
                 "ovr": 145,
                 "position": "ST",
-                "nation": 52,
+                "nation": 49,
                 "upgrade": 11,
-                "pay": 32
+                "pay": 33
             },
-            "value": 82000000000,
+            "value": 81700000000,
             "probability": 0.0078192868966736
         }
     ]
