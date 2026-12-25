@@ -4,44 +4,44 @@
     "name": "[쓸돌][3개 묶음] 행운의 반반 BP 카드 (1억 or 3억 각 50%) + 미니 보너스팩",
     "image": "/assets/image/item/14782_s.png",
     "price": 5500,
-    "efficiency": 0.0,
-    "expectedBp": 0,
+    "efficiency": 11197.743307695438,
+    "expectedBp": 615875881.9232491,
     "expectedValue": {
-        "[메인] 행운의 반반 BP 카드 (1억 or 3억 각 50%)": 3,
-        "[미니 보너스] PTG, 25UCL, 26PL Top Price 1406 (11강)": 3,
+        "bp_card": 600000000.0,
+        "bp_player": 15875881.923249168,
         "[블랙페스타] 쓸돌 코인": 11
     },
-    "efficiency1": 0.0,
-    "expectedBp1": 0,
+    "efficiency1": 11197.743307695438,
+    "expectedBp1": 615875881.9232491,
     "expectedValue1": {
-        "[메인] 행운의 반반 BP 카드 (1억 or 3억 각 50%)": 3,
-        "[미니 보너스] PTG, 25UCL, 26PL Top Price 1406 (11강)": 3,
+        "bp_card": 600000000.0,
+        "bp_player": 15875881.923249168,
         "[블랙페스타] 쓸돌 코인": 11
     },
     "percentile": null,
     "itemList": [
         {
             "item": {
-                "type": "other",
-                "id": -1,
+                "type": "bp",
+                "id": "25992",
                 "name": "[메인] 행운의 반반 BP 카드 (1억 or 3억 각 50%)",
                 "image": "/assets/image/item/200342128_s.png",
-                "expectedBp": 0,
+                "expectedBp": 200000000.0,
                 "expectedValue": {
-                    "[메인] 행운의 반반 BP 카드 (1억 or 3억 각 50%)": 1
+                    "bp_card": 200000000.0
                 }
             },
             "amount": 3
         },
         {
             "item": {
-                "type": "other",
-                "id": -1,
+                "type": "player-pack",
+                "id": "25991",
                 "name": "[미니 보너스] PTG, 25UCL, 26PL Top Price 1406 (11강)",
                 "image": "/assets/image/item/200242649_s.png",
-                "expectedBp": 0,
+                "expectedBp": 5291960.641083056,
                 "expectedValue": {
-                    "[미니 보너스] PTG, 25UCL, 26PL Top Price 1406 (11강)": 1
+                    "bp_player": 5291960.641083056
                 }
             },
             "amount": 3
